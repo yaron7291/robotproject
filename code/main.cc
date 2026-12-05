@@ -4,6 +4,7 @@
 #include <NetworkUdp.h>
 #include "mbedtls/md.h"
 #include "mbedtls/aes.h"
+#include "secrets.h"
 
 NetworkUDP udp;
 unsigned int udpPort = 4210;
@@ -236,7 +237,7 @@ void setup() {
   pinMode(leftdown, OUTPUT);
   pinMode(rightup, OUTPUT);
   pinMode(rightdown, OUTPUT);
-  WiFi.begin("Zvia", "0529217667");
+  WiFi.begin(WIFI_SSID, WIFI_PASSWORD);
   while (WiFi.status() != WL_CONNECTED) {
       delay(1000);
       Serial.println("Connecting to WiFi...");

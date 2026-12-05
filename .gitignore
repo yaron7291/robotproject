@@ -1,3 +1,5 @@
 *.stl
 *.3mf
 *.tmp
+# Private WiFi credentials
+code/secrets.h
